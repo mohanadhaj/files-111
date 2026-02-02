@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "عقارات الجوف",
+    "slug": "jouf-properties",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0c4a6e"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.joufproperties.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "يحتاج التطبيق للوصول للكاميرا لالتقاط صور العقارات",
+        "NSPhotoLibraryUsageDescription": "يحتاج التطبيق للوصول لمعرض الصور لاختيار صور العقارات",
+        "NSPhotoLibraryAddUsageDescription": "يحتاج التطبيق للوصول لحفظ الصور"
+      },
+      "buildNumber": "1"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0c4a6e"
+      },
+      "package": "com.joufproperties.app",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ],
+      "versionCode": 1
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id-here"
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "يحتاج التطبيق للوصول لمعرض الصور لاختيار صور العقارات"
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "يحتاج التطبيق للوصول للكاميرا لالتقاط صور العقارات"
+        }
+      ]
+    ]
+  }
+}
